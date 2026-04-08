@@ -1,3 +1,8 @@
+// Roger Zheng
+// CMPS 2242 Final Project - Image Processing and Hosting API
+// This Go server provides endpoints for user management, image upload (file and URL), image editing, and metadata storage.
+// It uses PostgreSQL to store original and edited images as byte arrays, along with user info and image metadata.
+// The server will support basic image processing operations like grayscale conversion and resizing (for now).
 package main
 
 import (
