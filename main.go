@@ -1,4 +1,3 @@
-// file: main.go
 package main
 
 import (
